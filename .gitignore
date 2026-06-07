@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+logs/
+*.h5
+*.keras
+*.zip
+*.tar.gz
+cats_and_dogs_filtered/
+.DS_Store
